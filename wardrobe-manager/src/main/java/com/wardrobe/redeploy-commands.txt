@@ -1,0 +1,67 @@
+===========================================
+WARDROBE MANAGER - RE-DEPLOY COMMANDS
+===========================================
+
+ALHAM 1 — HUUCHIN WAR USTGAH
+─────────────────────────────
+del "C:\Users\User\Downloads\apache-tomcat-10.1.53-windows-x64\apache-tomcat-10.1.53\webapps\wardrobe-manager.war"
+
+
+ALHAM 2 — HUUCHIN DEPLOY FOLDER USTGAH
+─────────────────────────────
+rmdir /s /q "C:\Users\User\Downloads\apache-tomcat-10.1.53-windows-x64\apache-tomcat-10.1.53\webapps\wardrobe-manager"
+
+
+ALHAM 2.5 — (NEMELT) DB USTGAH IF NEEDED
+─────────────────────────────
+del "C:\Users\User\buteelt_labs\workspace_sc_lab1\wardrobe-manager\data\wardrobe_db.mv.db"
+
+
+ALHAM 3 — ECLIPSE: MAVEN INSTALL
+─────────────────────────────
+Eclipse > Project right-click > Run As > Maven install
+BUILD SUCCESS hulee.
+
+
+ALHAM 4 — SHINE WAR-IIG COPY
+─────────────────────────────
+copy "C:\Users\User\buteelt_labs\workspace_sc_lab1\wardrobe-manager\target\wardrobe-manager.war" "C:\Users\User\Downloads\apache-tomcat-10.1.53-windows-x64\apache-tomcat-10.1.53\webapps\"
+
+
+ALHAM 5 — TOMCAT START
+─────────────────────────────
+cd C:\Users\User\Downloads\apache-tomcat-10.1.53-windows-x64\apache-tomcat-10.1.53\bin
+set JAVA_HOME=C:\Program Files\Java\jdk-23
+startup.bat
+
+
+===========================================
+URL-UUD
+===========================================
+Backend:  http://localhost:8080/wardrobe-manager
+Frontend: http://localhost:5173
+
+
+===========================================
+TOMCAT-IIG ZOGSOOH
+===========================================
+Tomcat ajilladag cmd dotor: Ctrl+C
+Esvel:
+cd C:\Users\User\Downloads\apache-tomcat-10.1.53-windows-x64\apache-tomcat-10.1.53\bin
+set JAVA_HOME=C:\Program Files\Java\jdk-23
+shutdown.bat
+
+
+===========================================
+VITE (FRONTEND) START
+===========================================
+cd "C:\Users\User\Downloads\Wardrobe manager design layout (1)"
+pnpm dev
+(esvel: npm run dev)
+
+
+===========================================
+TEST USER
+===========================================
+Username: react1
+Password: pass123

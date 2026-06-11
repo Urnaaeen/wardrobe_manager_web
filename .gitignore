@@ -1,0 +1,31 @@
+# ---- Frontend (buteelt juu) ----
+node_modules/
+dist/
+.dist/
+.vite/
+
+# ---- Backend (wardrobe-manager) ----
+target/
+data/
+*.class
+*.jar
+*.war
+*.mv.db
+*.trace.db
+
+# Sensitive configuration (DB credentials, etc.)
+**/src/main/resources/database.properties
+**/src/main/resources/application.properties
+
+# ---- IDE ----
+.project
+.settings/
+.classpath
+.mvn/
+.idea/
+.vscode/
+*.iml
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
